@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>Artesanias Andinas</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>artesanias_andinas</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(FLUTTER_BUILD_NAME)</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>CFBundleVersion</key>
+	<string>$(FLUTTER_BUILD_NUMBER)</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIMainStoryboardFile</key>
+	<string>Main</string>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
+	<key>UIApplicationSupportsIndirectInputEvents</key>
+	<true/>
+	
+	<!-- ═══════════════════════════════════════════════════════════ -->
+	<!-- ══ Lab 17: Permisos de Geolocalización (ya existentes) ═════ -->
+	<!-- ═══════════════════════════════════════════════════════════ -->
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Artesanías Andinas necesita tu ubicación para mostrar artesanos y talleres cercanos en Cusco.</string>
+	
+	<!-- ═══════════════════════════════════════════════════════════ -->
+	<!-- ══ Lab 18: Permisos de Cámara y Biometría ══════════════════ -->
+	<!-- ═══════════════════════════════════════════════════════════ -->
+	
+	<!-- Permiso para usar la cámara del dispositivo -->
+	<key>NSCameraUsageDescription</key>
+	<string>La cámara permite fotografiar artesanías para añadirlas al catálogo o actualizar la foto de tu perfil de artesano.</string>
+	
+	<!-- Permiso para acceder a la galería de fotos del dispositivo -->
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Accedemos a tu galería para que puedas seleccionar fotos de tus artesanías y subirlas al catálogo de Artesanías Andinas.</string>
+	
+	<!-- Permiso para guardar fotos capturadas en la galería (opcional) -->
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Guardamos las fotos de tus artesanías en tu galería como respaldo local.</string>
+	
+	<!-- Permiso para usar Face ID en iPhone X+ y iPad Pro con Face ID -->
+	<key>NSFaceIDUsageDescription</key>
+	<string>Face ID permite iniciar sesión de forma segura y rápida en Artesanías Andinas sin necesidad de contraseña.</string>
+	
+</dict>
+</plist>
